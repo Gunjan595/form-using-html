@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detailed Registration Form</title>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="#" method="post">
+
+    <!-- Personal Details -->
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>First Name:</label><br>
+        <input type="text" name="fname"><br><br>
+
+        <label>Last Name:</label><br>
+        <input type="text" name="lname"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other<br><br>
+    </fieldset>
+
+    <br>
+
+    <!-- Address -->
+    <fieldset>
+        <legend>Address Details</legend>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="40"></textarea><br><br>
+
+        <label>City:</label><br>
+        <input type="text" name="city"><br><br>
+
+        <label>State:</label><br>
+        <input type="text" name="state"><br><br>
+
+        <label>Zip Code:</label><br>
+        <input type="number" name="zip"><br><br>
+
+        <label>Country:</label><br>
+        <select name="country">
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+        </select><br><br>
+    </fieldset>
+
+    <br>
+
+    <!-- Education -->
+    <fieldset>
+        <legend>Education Details</legend>
+
+        <label>Highest Qualification:</label><br>
+        <select name="qualification">
+            <option>High School</option>
+            <option>Diploma</option>
+            <option>Undergraduate</option>
+            <option>Postgraduate</option>
+        </select><br><br>
+
+        <label>College Name:</label><br>
+        <input type="text" name="college"><br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skill"> HTML
+        <input type="checkbox" name="skill"> CSS
+        <input type="checkbox" name="skill"> JavaScript
+        <input type="checkbox" name="skill"> Python<br><br>
+
+        <label>Upload Resume:</label><br>
+        <input type="file" name="resume"><br><br>
+    </fieldset>
+
+    <br>
+
+    <!-- Preferences -->
+    <fieldset>
+        <legend>Preferences</legend>
+
+        <label>Preferred Job Role:</label><br>
+        <input type="text" name="job"><br><br>
+
+        <label>Available Start Date:</label><br>
+        <input type="date" name="start"><br><br>
+
+        <label>Preferred Work Mode:</label><br>
+        <input type="radio" name="mode"> Remote
+        <input type="radio" name="mode"> On-site
+        <input type="radio" name="mode"> Hybrid<br><br>
+
+        <label>Additional Comments:</label><br>
+        <textarea name="comments" rows="4" cols="40"></textarea><br><br>
+    </fieldset>
+
+    <br>
+
+    <!-- Terms -->
+    <input type="checkbox" name="terms"> I agree to the terms and conditions<br><br>
+
+    <!-- Buttons -->
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
